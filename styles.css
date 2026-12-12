@@ -612,3 +612,10 @@ a:focus-visible,select:focus-visible {outline:3px solid var(--teal);outline-offs
 .editorial .education-grid .credential-type {font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#555}
 .editorial .education-grid .credential-date {color:var(--text-secondary);font-size:14px}
 @media(max-width:650px){.editorial .education-grid{grid-template-columns:1fr;gap:16px}.nav-name{font-size:27px}}
+
+/* Balance project previews within editorial feature panels */
+.editorial .feature-visual {padding:24px;min-height:0}
+.editorial .feature-visual > div {width:100%;max-width:480px}
+.editorial .feature-visual svg {width:100%;max-width:460px;height:auto}
+.editorial .feature-visual small {font-size:12px;line-height:1.5;margin-top:12px}
+@media(max-width:480px){.editorial .feature-visual{padding:16px}}
