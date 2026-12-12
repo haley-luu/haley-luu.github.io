@@ -76,13 +76,13 @@ p {
 }
 
 main {
-  max-width: 1080px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 60px 24px 80px;
 }
 
 section {
-  margin-bottom: 70px;
+  margin-bottom: 48px;
 }
 
 section:last-child {
@@ -107,7 +107,7 @@ nav {
 }
 
 .nav-container {
-  max-width: 1080px;
+  max-width: 1280px;
   margin: 0 auto;
   padding: 16px 24px;
   display: flex;
@@ -155,7 +155,7 @@ nav {
 
 .hero-content,
 .page-header-content {
-  max-width: 1080px;
+  max-width: 1280px;
   margin: 0 auto;
 }
 
@@ -176,7 +176,7 @@ nav {
 }
 
 .intro {
-  max-width: 790px;
+  max-width: 900px;
   margin-bottom: 0px;
   font-size: 18px;
 }
@@ -196,7 +196,7 @@ nav {
 
 .page-intro,
 .section-intro {
-  max-width: 800px;
+  max-width: 900px;
   color: var(--text-secondary);
   font-size: 18px;
 }
@@ -354,7 +354,7 @@ nav {
 ------------------------------ */
 
 .content-block {
-  max-width: 820px;
+  max-width: 900px;
   margin-bottom: 48px;
 }
 
@@ -465,3 +465,60 @@ footer p {
     padding-top: 45px;
   }
 }
+
+/* Botanical & Plum visual identity */
+:root {
+ --background:#f7f3ed; --surface:#fff; --hero-background:#502c46;
+ --text-primary:#302b30; --text-secondary:#5f565d;
+ --accent:#502c46; --accent-dark:#402238; --accent-light:#f2e3e8;
+ --soft-lilac:#e4ede7; --border:#ded6ce; --shadow:rgba(50,35,45,.08);
+ --sage:#53786b; --gold:#c5a36d; --rose:#dcc4c6; --blue:#526c89;
+}
+.hero,.page-header {
+ color:#fff; background:linear-gradient(115deg,#502c46 25%,#684458 100%);
+ border-bottom:5px solid var(--gold);
+}
+.hero {padding:72px 32px 64px}
+.page-header {padding:48px 32px 44px}
+.hero .eyebrow,.page-header .eyebrow {color:#eed2ba}
+.hero .headline,.page-header .page-intro {color:#f2e8ec}
+.hero .intro {color:#fff}
+.hero .button {background:#f7f3ed;color:var(--accent-dark);border-color:#f7f3ed}
+.hero .button.secondary {background:transparent;color:white;border-color:#e5cfd9}
+.hero .button:hover {background:#e8d8cf;color:var(--accent-dark)}
+.page-header .tag {background:#f2e3e8;color:#402238}
+.page-header .tag.lilac {background:#e4ede7;color:#294c40}
+main {padding:44px 32px 64px}
+.nav-container {padding-inline:32px}
+h2 {color:var(--accent);font-size:clamp(25px,3vw,32px)}
+main section > h2:after {content:"";display:block;width:48px;height:3px;margin-top:12px;background:var(--gold);border-radius:2px}
+.card,.experience-card {border-top:3px solid var(--sage)}
+.card {min-width:0;transition:box-shadow .2s ease}
+.card:hover {box-shadow:0 7px 22px var(--shadow)}
+.tag.lilac {color:#294c40}
+.skill-box:nth-child(3n+2){border-left-color:var(--sage)}
+.skill-box:nth-child(3n+3){border-left-color:var(--gold)}
+.project-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.project-grid .card {border-top:0;overflow:hidden}
+.project-art {margin:-28px -28px 22px;min-height:110px;padding:20px 28px;display:flex;align-items:center;gap:18px;color:white;background:var(--project-color,var(--sage))}
+.project-art svg {width:84px;height:64px;flex:none}
+.project-art span {font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.project-grid .card[data-category="epi"] {--project-color:#502c46}
+.project-grid .card[data-category="stats"] {--project-color:#876639}
+.project-grid .card[data-category="research"] {--project-color:#526c89}
+.project-overview {display:grid;grid-template-columns:minmax(0,1fr) minmax(250px, .42fr);gap:36px;align-items:start}
+.project-facts {background:#e4ede7;border:1px solid #ceddd3;border-radius:12px;padding:24px}
+.project-facts h3 {color:#294c40}
+.project-facts dl {margin:0}
+.project-facts dt {font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:700;color:#345d4e;margin-top:12px}
+.project-facts dd {margin:2px 0 0}
+.workflow-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+.case-study .study-flow {max-width:900px}
+.case-study .study-step {background:#f0e5ea}
+.case-study .study-flow .card:first-child {background:#e4ede7}
+.case-study .study-flow .card:last-child {background:#f5ead8;border-top-color:var(--gold)}
+footer {background:var(--accent-dark)}
+a:focus-visible,select:focus-visible {outline:3px solid var(--sage);outline-offset:4px}
+@media(min-width:1100px){.project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.hero,.page-header{padding:40px 24px}.nav-container,main{padding-inline:24px}.project-overview,.workflow-grid,.project-grid{grid-template-columns:1fr}.project-art{min-height:90px}.page-header h1{font-size:clamp(32px,7vw,48px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
