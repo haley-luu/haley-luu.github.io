@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Healthcare data integration and dashboard development practicum by Haley Luu.">
+<title>Healthcare Analytics | Haley Luu</title>
+<link rel="stylesheet" href="../../styles.css">
+<style>
+.demo-table {width:100%;border-collapse:collapse;font-size:14px}
+.demo-table th,.demo-table td {padding:10px;text-align:left;border-bottom:1px solid var(--border)}
+.demo-table th {background:var(--accent-light)}
+.table-scroll {overflow-x:auto}
+.demo-controls {display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0}
+.demo-controls select {font:inherit;padding:6px;border:1px solid var(--border);border-radius:6px;background:white;color:var(--text-primary)}
+</style>
+</head>
+<body>
+<nav><div class="nav-container"><a class="nav-name" href="../../index.html">Haley Luu</a><div class="nav-links">
+<a href="../../index.html">Home</a><a href="../../about.html">About</a><a href="../../experience.html">Experience</a><a class="active" href="../../projects.html">Projects</a><a href="../../skills.html">Skills</a><a href="../../resume.html">Resume</a><a href="../../contact.html">Contact</a>
+</div></div></nav>
+<header class="page-header"><div class="page-header-content">
+<p class="eyebrow">Applied Healthcare Analytics | Summer 2026</p>
+<h1>Healthcare Data Integration &amp; Dashboard Development</h1>
+<p class="page-intro">Connected Care Exchange / RGV HIE · MPH Epidemiology Practicum</p>
+<div class="tags"><span class="tag">Amazon QuickSight</span><span class="tag lilac">SQL Server</span><span class="tag">Data Integration</span><span class="tag lilac">Healthcare Informatics</span></div>
+</div></header>
+<main>
+<a href="../../projects.html">← All projects</a>
+<section style="margin-top:32px">
+<h2>Project Overview</h2>
+<p class="section-intro">I developed an interactive Hospital Alerts dashboard to bring patient demographics and hospital encounter information together for authorized healthcare users. The goal was to support care coordination and patient follow-up following hospital encounters.</p>
+<div class="cards">
+<div class="card"><h3>Data integration</h3><p>Prepared a reporting dataset using relational joins, field selection and standardization with an existing SQL Server data source in direct query mode.</p></div>
+<div class="card"><h3>Dashboard development</h3><p>Designed table-based views of hospital encounters and patient demographics, and documented the development workflow for HIE staff.</p></div>
+</div>
+</section>
+<section><h2>Technical Workflow</h2>
+<div class="experience-list">
+<div class="experience-card"><h3>01 · Identify relevant data</h3><p>Review available healthcare data and identify information appropriate to the reporting objective.</p></div>
+<div class="experience-card"><h3>02 · Prepare the dataset</h3><p>Integrate related records using inner and left joins; standardize and select fields; consider missingness and record duplication.</p></div>
+<div class="experience-card"><h3>03 · Develop reporting views</h3><p>Organize encounter and demographic information into accessible interactive visuals in Amazon QuickSight.</p></div>
+<div class="experience-card"><h3>04 · Support knowledge transfer</h3><p>Demonstrate the workflow to stakeholders and develop technical guidance for future development and maintenance.</p></div>
+</div></section>
+<section><h2>Interactive Dashboard Demonstration</h2>
+<p class="section-intro">This independent, simplified web demonstration uses entirely fictional records. It illustrates the concept of linking encounter and demographic views; it is not an original QuickSight screenshot, a replica of an internal system, or a live clinical tool.</p>
+<div class="card">
+<h3>Hospital encounter overview</h3><p><strong>Synthetic data only</strong></p>
+<div class="demo-controls"><label for="filter">Encounter type:</label><select id="filter"><option value="all">All encounters</option><option value="Emergency">Emergency</option><option value="Inpatient">Inpatient</option></select></div>
+<p id="counts" role="status" aria-live="polite"></p>
+<h3>Hospital encounters</h3>
+<div class="table-scroll"><table class="demo-table"><thead><tr><th scope="col">Encounter ID</th><th scope="col">Demo patient</th><th scope="col">Type</th><th scope="col">Status</th></tr></thead><tbody id="encounters"></tbody></table></div>
+<h3 style="margin-top:24px">Patient demographics</h3>
+<div class="table-scroll"><table class="demo-table"><thead><tr><th scope="col">Demo patient</th><th scope="col">Age group</th><th scope="col">Coverage</th></tr></thead><tbody id="patients"></tbody></table></div>
+<noscript><p>Enable JavaScript to view and filter the fictional demonstration records.</p></noscript>
+</div>
+</section>
+<section><h2>Epidemiologic &amp; Data Quality Considerations</h2>
+<div class="content-block"><p>Patients can have multiple encounters or diagnoses, so a row count should not automatically be interpreted as a count of unique patients. Joining datasets can introduce duplicate records or exclude people without matching encounters. Missing information also does not necessarily indicate the absence of a condition or service.</p><p>These considerations are important for interpreting healthcare utilization, characterizing patient populations, and developing valid future reporting measures.</p></div>
+</section>
+<section><h2>Deliverables &amp; Outcomes</h2><div class="content-block"><p>Completed dashboard development, workflow demonstration and technical documentation. The dashboard was intended to support care coordination; improvements in clinical outcomes or healthcare utilization were not measured as part of the practicum.</p><p>Original organizational materials, patient records and internal system configurations are not publicly shared. This page contains only a general project summary and an independent fictional demonstration.</p></div><a class="button secondary" href="../../projects.html">View all projects</a></section>
+</main>
+<footer><p>© 2026 Haley Luu | Built with GitHub Pages</p></footer>
+<script>
+const encounters = [
+["E001","P001","Emergency","Discharged"],
+["E002","P002","Inpatient","Discharged"],
+["E003","P001","Inpatient","Admitted"],
+["E004","P003","Emergency","Discharged"],
+["E005","P004","Inpatient","Discharged"],
+["E006","P005","Emergency","Discharged"]
+];
+const patients = [["P001","45–64","Commercial"],["P002","65+","Medicare"],["P003","18–44","Medicaid"],["P004","65+","Medicare"],["P005","45–64","Unknown"]];
+function renderRows(id, rows) {
+ const body = document.getElementById(id);
+ body.replaceChildren();
+ rows.forEach(row => {
+  const tr = document.createElement("tr");
+  row.forEach(value => {const td = document.createElement("td");td.textContent=value;tr.appendChild(td);});
+  body.appendChild(tr);
+ });
+}
+function render() {
+ const filter = document.getElementById("filter").value;
+ const rows = encounters.filter(row => filter === "all" || row[2] === filter);
+ const ids = new Set(rows.map(row => row[1]));
+ renderRows("encounters",rows);
+ renderRows("patients",patients.filter(row=>ids.has(row[0])));
+ document.getElementById("counts").textContent = rows.length+" encounters · "+ids.size+" unique fictional patients";
+}
+document.getElementById("filter").addEventListener("change",render);
+render();
+</script>
+</body></html>
