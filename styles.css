@@ -601,3 +601,14 @@ a:focus-visible,select:focus-visible {outline:3px solid var(--teal);outline-offs
 .editorial .feature-visual > div {width:100%;max-width:340px;text-align:center}
 .editorial .feature-visual svg {display:block;width:100%;max-width:300px;margin:auto;height:auto}
 @media(max-width:480px){.editorial .closing-actions {flex-direction:column;gap:18px}}
+
+/* Refined editorial identity and education */
+.nav-name {font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;font-weight:600;letter-spacing:-.025em;line-height:1.15}
+.editorial .hero h1 {font-size:clamp(48px,6vw,80px);line-height:1.04}
+.editorial .education-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 44px;margin-top:32px}
+.editorial .education-grid article {border-top:1px solid #bdb8b0;padding:22px 0 10px;min-width:0}
+.editorial .education-grid h3 {margin:8px 0 10px;font-size:clamp(27px,3vw,36px)}
+.editorial .education-grid p {margin-bottom:6px}
+.editorial .education-grid .credential-type {font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:#555}
+.editorial .education-grid .credential-date {color:var(--text-secondary);font-size:14px}
+@media(max-width:650px){.editorial .education-grid{grid-template-columns:1fr;gap:16px}.nav-name{font-size:27px}}
