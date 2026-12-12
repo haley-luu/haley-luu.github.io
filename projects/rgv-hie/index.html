@@ -13,6 +13,7 @@
 .table-scroll {overflow-x:auto}
 .demo-controls {display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:16px 0}
 .demo-controls select {font:inherit;padding:6px;border:1px solid var(--border);border-radius:6px;background:white;color:var(--text-primary)}
+.demo-table th,.demo-table td{white-space:nowrap}.demo-table th{font-size:13px}.demo-table tbody tr:nth-child(even){background:#f7f8fa}.table-scroll{max-width:100%;border:1px solid var(--border);border-radius:6px}.demo-table th:first-child,.demo-table td:first-child{position:sticky;left:0;background:#f0f4f8;box-shadow:1px 0 0 var(--border)}.demo-hint{font-size:14px;color:var(--text-secondary)}.demo-controls button{font:inherit;padding:6px 12px;border:1px solid var(--border);background:white;border-radius:6px;cursor:pointer}.case-study main{min-width:0}.case-study .card{min-width:0}
 </style>
 </head>
 <body class="case-study">
@@ -46,13 +47,11 @@
 <section><h2>Interactive Dashboard Demonstration</h2>
 <p class="section-intro">This independent, simplified web demonstration uses entirely fictional records. It illustrates the concept of linking encounter and demographic views; it is not an original QuickSight screenshot, a replica of an internal system, or a live clinical tool.</p>
 <div class="card">
-<h3>Hospital encounter overview</h3><p><strong>Synthetic data only</strong></p>
-<div class="demo-controls"><label for="filter">Encounter type:</label><select id="filter"><option value="all">All encounters</option><option value="Emergency">Emergency</option><option value="Inpatient">Inpatient</option></select></div>
-<p id="counts" role="status" aria-live="polite"></p>
-<h3>Hospital encounters</h3>
-<div class="table-scroll"><table class="demo-table"><thead><tr><th scope="col">Encounter ID</th><th scope="col">Demo patient</th><th scope="col">Type</th><th scope="col">Status</th></tr></thead><tbody id="encounters"></tbody></table></div>
-<h3 style="margin-top:24px">Patient demographics</h3>
-<div class="table-scroll"><table class="demo-table"><thead><tr><th scope="col">Demo patient</th><th scope="col">Age group</th><th scope="col">Coverage</th></tr></thead><tbody id="patients"></tbody></table></div>
+<h3>Hospital Alerts — fictional demonstration</h3><p><strong>Synthetic data only.</strong> All people, facilities, identifiers, contact and coverage details are invented. Field labels are generalized for public demonstration.</p>
+<div class="demo-controls"><label for="filter">Department:</label><select id="filter"><option value="all">All departments</option><option value="Emergency">Emergency</option><option value="Inpatient">Inpatient</option></select><label for="patient-filter">Patient:</label><select id="patient-filter"><option value="all">All patients</option></select><button type="button" id="reset-demo">Reset filters</button></div>
+<p id="counts" role="status" aria-live="polite"></p><p class="demo-hint">Scroll horizontally to explore all fields. Both tables respond to the filters above.</p>
+<h3>Hospital Events with Diagnoses</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Hospital events scrollable table"><table class="demo-table"><thead><tr><th scope="col">Patient ID</th><th scope="col">Demo record ID</th><th scope="col">First name</th><th scope="col">Last name</th><th scope="col">Date of birth</th><th scope="col">Admission date</th><th scope="col">Discharge date</th><th scope="col">Facility</th><th scope="col">Department</th><th scope="col">Admission reason</th><th scope="col">Admitting provider</th><th scope="col">Discharge disposition</th><th scope="col">Diagnosis code</th><th scope="col">Diagnosis description</th></tr></thead><tbody id="encounters"></tbody></table></div>
+<h3 style="margin-top:24px">Patient Demographics</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Patient demographics scrollable table"><table class="demo-table"><thead><tr><th scope="col">Patient ID</th><th scope="col">Demo record ID</th><th scope="col">First name</th><th scope="col">Last name</th><th scope="col">Middle name</th><th scope="col">Date of birth</th><th scope="col">Street address</th><th scope="col">City</th><th scope="col">State</th><th scope="col">ZIP code</th><th scope="col">Home phone</th><th scope="col">Primary care provider ID</th><th scope="col">PCP first name</th><th scope="col">PCP last name</th><th scope="col">Insurance plan ID</th><th scope="col">Insurance company</th><th scope="col">Insurance company phone</th><th scope="col">Insured employer</th><th scope="col">Policy number</th><th scope="col">Insurance updated</th></tr></thead><tbody id="patients"></tbody></table></div>
 <noscript><p>Enable JavaScript to view and filter the fictional demonstration records.</p></noscript>
 </div>
 </section>
@@ -63,33 +62,25 @@
 </main>
 <footer><p>© 2026 Haley Luu | Built with GitHub Pages</p></footer>
 <script>
-const encounters = [
-["E001","P001","Emergency","Discharged"],
-["E002","P002","Inpatient","Discharged"],
-["E003","P001","Inpatient","Admitted"],
-["E004","P003","Emergency","Discharged"],
-["E005","P004","Inpatient","Discharged"],
-["E006","P005","Emergency","Discharged"]
+const people = [
+["P001","DEMO-101","Avery","Sample","J","1972-04-15","Demo address 1","Example City","VA","00000","202-555-0101","PCP-01","Morgan","Example","PLAN-A","Demo Commercial","202-555-0111","Example Employer","DEMO-POL-01","2026-05-01"],
+["P002","DEMO-102","Jordan","Sample","R","1955-09-22","Demo address 2","Example City","VA","00000","202-555-0102","PCP-02","Taylor","Example","PLAN-B","Demo Medicare","202-555-0112","Not applicable","DEMO-POL-02","2026-05-03"],
+["P003","DEMO-103","Casey","Sample","—","1992-01-12","Demo address 3","Example Town","VA","00000","202-555-0103","PCP-01","Morgan","Example","PLAN-C","Demo Medicaid","202-555-0113","Not recorded","DEMO-POL-03","2026-05-06"],
+["P004","DEMO-104","Riley","Sample","M","1958-11-08","Demo address 4","Example Town","VA","00000","202-555-0104","PCP-03","Jamie","Example","PLAN-B","Demo Medicare","202-555-0112","Not applicable","DEMO-POL-04","2026-05-09"],
+["P005","DEMO-105","Quinn","Sample","—","1980-07-19","Not recorded","Example City","VA","00000","Not recorded","—","—","—","—","Unknown","—","—","—","—"]
 ];
-const patients = [["P001","45–64","Commercial"],["P002","65+","Medicare"],["P003","18–44","Medicaid"],["P004","65+","Medicare"],["P005","45–64","Unknown"]];
-function renderRows(id, rows) {
- const body = document.getElementById(id);
- body.replaceChildren();
- rows.forEach(row => {
-  const tr = document.createElement("tr");
-  row.forEach(value => {const td = document.createElement("td");td.textContent=value;tr.appendChild(td);});
-  body.appendChild(tr);
- });
-}
-function render() {
- const filter = document.getElementById("filter").value;
- const rows = encounters.filter(row => filter === "all" || row[2] === filter);
- const ids = new Set(rows.map(row => row[1]));
- renderRows("encounters",rows);
- renderRows("patients",patients.filter(row=>ids.has(row[0])));
- document.getElementById("counts").textContent = rows.length+" encounters · "+ids.size+" unique fictional patients";
-}
-document.getElementById("filter").addEventListener("change",render);
-render();
+const events = [
+["P001","2026-06-01","2026-06-01","Demo Hospital A","Emergency","Abdominal pain","Dr. Example A","Home","R10.9","Unspecified abdominal pain"],
+["P002","2026-06-02","2026-06-05","Demo Hospital B","Inpatient","Shortness of breath","Dr. Example B","Home","R06.02","Shortness of breath"],
+["P001","2026-06-12","—","Demo Hospital A","Inpatient","Dehydration","Dr. Example A","Still admitted","E86.0","Dehydration"],
+["P003","2026-06-04","2026-06-04","Demo Hospital A","Emergency","Headache","Dr. Example C","Home","R51.9","Headache, unspecified"],
+["P004","2026-06-06","2026-06-09","Demo Hospital B","Inpatient","Pneumonia","Dr. Example B","Home","J18.9","Pneumonia, unspecified organism"],
+["P005","2026-06-07","2026-06-07","Demo Hospital A","Emergency","Dizziness","Dr. Example C","Home","R42","Dizziness and giddiness"]
+];
+const patientFilter=document.getElementById("patient-filter");
+people.forEach(p=>{const o=document.createElement("option");o.value=p[0];o.textContent=p[0]+" — "+p[2]+" "+p[3];patientFilter.appendChild(o)});
+function renderRows(id,rows){const body=document.getElementById(id);body.replaceChildren();rows.forEach(row=>{const tr=document.createElement("tr");row.forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.appendChild(td)});body.appendChild(tr)})}
+function render(){const department=document.getElementById("filter").value;const patient=patientFilter.value;const rows=events.filter(e=>(department==="all"||e[4]===department)&&(patient==="all"||e[0]===patient));const ids=new Set(rows.map(e=>e[0]));renderRows("encounters",rows.map(e=>{const p=people.find(p=>p[0]===e[0]);return [p[0],p[1],p[2],p[3],p[5],...e.slice(1)]}));renderRows("patients",people.filter(p=>ids.has(p[0])));document.getElementById("counts").textContent=rows.length+" encounters · "+ids.size+" unique fictional patients";}
+document.getElementById("filter").addEventListener("change",render);patientFilter.addEventListener("change",render);document.getElementById("reset-demo").addEventListener("click",()=>{document.getElementById("filter").value="all";patientFilter.value="all";render()});render();
 </script>
 </body></html>
