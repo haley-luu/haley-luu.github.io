@@ -15,7 +15,7 @@
 .demo-controls select {font:inherit;padding:6px;border:1px solid var(--border);border-radius:6px;background:white;color:var(--text-primary)}
 </style>
 </head>
-<body>
+<body class="case-study">
 <nav><div class="nav-container"><a class="nav-name" href="../../index.html">Haley Luu</a><div class="nav-links">
 <a href="../../index.html">Home</a><a href="../../about.html">About</a><a href="../../experience.html">Experience</a><a class="active" href="../../projects.html">Projects</a><a href="../../skills.html">Skills</a><a href="../../resume.html">Resume</a><a href="../../contact.html">Contact</a>
 </div></div></nav>
@@ -28,15 +28,16 @@
 <main>
 <a href="../../projects.html">← All projects</a>
 <section style="margin-top:32px">
-<h2>Project Overview</h2>
+<div class="project-overview"><div><h2>Project Overview</h2>
 <p class="section-intro">I developed an interactive Hospital Alerts dashboard to bring patient demographics and hospital encounter information together for authorized healthcare users. The goal was to support care coordination and patient follow-up following hospital encounters.</p>
+</div><aside class="project-facts"><h3>Project at a glance</h3><dl><dt>Setting</dt><dd>MPH practicum · Summer 2026</dd><dt>Tools</dt><dd>SQL Server · Amazon QuickSight</dd><dt>Focus</dt><dd>Healthcare data integration</dd><dt>Deliverable</dt><dd>Hospital Alerts dashboard</dd><dt>Public demo</dt><dd>Fictional records only</dd></dl></aside></div>
 <div class="cards">
 <div class="card"><h3>Data integration</h3><p>Prepared a reporting dataset using relational joins, field selection and standardization with an existing SQL Server data source in direct query mode.</p></div>
 <div class="card"><h3>Dashboard development</h3><p>Designed table-based views of hospital encounters and patient demographics, and documented the development workflow for HIE staff.</p></div>
 </div>
 </section>
 <section><h2>Technical Workflow</h2>
-<div class="experience-list">
+<div class="experience-list workflow-grid">
 <div class="experience-card"><h3>01 · Identify relevant data</h3><p>Review available healthcare data and identify information appropriate to the reporting objective.</p></div>
 <div class="experience-card"><h3>02 · Prepare the dataset</h3><p>Integrate related records using inner and left joins; standardize and select fields; consider missingness and record duplication.</p></div>
 <div class="experience-card"><h3>03 · Develop reporting views</h3><p>Organize encounter and demographic information into accessible interactive visuals in Amazon QuickSight.</p></div>
