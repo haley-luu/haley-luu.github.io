@@ -15,11 +15,11 @@
 
   <title>Contact | Haley Luu</title>
 
-  <link rel="stylesheet" href="styles.css?v=20261211-3">
+  <link rel="stylesheet" href="styles.css?v=20261211-5">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
 </head>
 
-<body>
+<body class="editorial interior">
   <nav>
     <div class="nav-container">
       <a class="nav-name" href="/">Haley Luu</a>
@@ -40,7 +40,7 @@
     <div class="page-header-content">
       <p class="eyebrow">Connect With Me</p>
 
-      <h1>Contact</h1>
+      <h1>Let's connect.</h1>
 
       <p class="page-intro">
         I welcome opportunities to connect with professionals and organizations
@@ -50,33 +50,10 @@
     </div>
   </header>
 
-  <main>
-    <div class="contact-box">
-      <h2>Get in Touch</h2>
-
-      <p>
-        Feel free to reach out by email or connect with me on LinkedIn.
-      </p>
-
-      <div class="contact-links">
-        <a href="mailto:haleyluu.contact@gmail.com">
-          Email
-        </a>
-
-        <a
-          href="https://www.linkedin.com/in/haley-luu/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LinkedIn
-        </a>
-
-      </div>
-    </div>
-  </main>
+  <main><div class="contact-layout"><div class="contact-details"><p class="eyebrow">Get in touch</p><h2>Find me here.</h2><p>I welcome professional opportunities, research collaborations and conversations about public health.</p><h3>Email</h3><p><a href="mailto:haleyluu.contact@gmail.com">haleyluu.contact@gmail.com</a></p><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/haley-luu/" target="_blank" rel="noopener noreferrer">Connect with me ↗</a></p><h3>Resume</h3><p><a href="resume.html">View my Resume →</a></p></div><form class="contact-form" id="contact-draft"><h2>Write me a message.</h2><p>Compose your message here and open it in your email application.</p><label for="sender-name">Name</label><input id="sender-name" name="name" autocomplete="name" required><label for="sender-email">Email address</label><input id="sender-email" name="email" type="email" autocomplete="email" required><label for="subject">Subject</label><input id="subject" name="subject" required><label for="message">Message</label><textarea id="message" name="message" required></textarea><button class="button" type="submit">Open email draft →</button><p class="contact-note">This form opens your email application; it does not send or store messages on this website.</p><noscript><p>Please use the email link to contact me.</p></noscript></form></div></main>
 
   <footer>
     <p>© 2026 Haley Luu | Built with GitHub Pages</p>
   </footer>
-</body>
+<script>document.getElementById("contact-draft").addEventListener("submit",function(e){e.preventDefault();const f=new FormData(this);const body=f.get("message")+"\n\nFrom: "+f.get("name")+"\nEmail: "+f.get("email");window.location.href="mailto:haleyluu.contact@gmail.com?subject="+encodeURIComponent(f.get("subject"))+"&body="+encodeURIComponent(body)});</script></body>
 </html>
