@@ -619,3 +619,44 @@ a:focus-visible,select:focus-visible {outline:3px solid var(--teal);outline-offs
 .editorial .feature-visual svg {width:100%;max-width:460px;height:auto}
 .editorial .feature-visual small {font-size:12px;line-height:1.5;margin-top:12px}
 @media(max-width:480px){.editorial .feature-visual{padding:16px}}
+
+/* Editorial interior pages */
+.editorial.interior main {max-width:var(--container);margin:auto;padding:40px var(--gutter) 72px}
+.editorial.interior .page-header {padding-block:56px 40px;border-bottom:1px solid #dedbd6;background:#f3f2ef}
+.editorial.interior .page-header h1 {font-size:clamp(48px,6vw,76px);margin-bottom:18px}
+.editorial.interior .page-intro {color:#555;max-width:850px}
+.editorial.interior main > section {margin:0 0 48px!important}
+.editorial.interior main > section:last-child {margin-bottom:0!important}
+.editorial.interior main > :not(section) + section {margin-top:48px!important}
+.editorial .experience-card,.editorial .skill-box {border:0;border-top:1px solid #bdb8b0;border-radius:0;box-shadow:none;padding:24px 0;background:transparent}
+.editorial .experience-list {gap:24px}
+.editorial .experience-meta {font-weight:600;color:#292929;margin:4px 0}
+.editorial .experience-date {font-size:15px;color:#666;margin-bottom:18px}
+.editorial .tag,.editorial .tag.lilac {background:#f1efec;color:#444;border-radius:3px}
+.editorial .card-link {color:#292929;text-decoration:underline;text-underline-offset:5px}
+.editorial .project-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 44px}
+.editorial .project-gallery .gallery-item {min-width:0;padding:24px 0;border-top:1px solid #bdb8b0;display:flex;flex-direction:column;align-items:flex-start}
+.editorial .gallery-item .card-link,.editorial .gallery-item .project-status {margin-top:auto;padding-top:16px}
+.editorial .gallery-item .project-status {color:#666;font-size:14px}
+.editorial .gallery-preview {width:100%;padding:20px;background:#f3f2ef;text-align:center;margin-bottom:20px}
+.editorial .gallery-preview svg {width:100%;max-width:400px;height:auto;display:block;margin:auto}
+.editorial .gallery-preview small {display:block;font-size:12px;margin-top:8px;color:#555}
+.editorial .skills-grid {gap:24px 44px;margin-top:24px}
+.editorial .language-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.editorial .language-grid article {border-top:1px solid #bdb8b0;padding-top:18px}
+.editorial .resume-box,.editorial .contact-box {max-width:none;border:0;border-radius:0;box-shadow:none;padding:0}
+.editorial .resume-viewer {width:100%;height: min(1000px,85vh);border:1px solid #dedbd6;margin-top:28px;background:#f3f2ef}
+.editorial .contact-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(24px,6vw,72px);align-items:start}
+.editorial .contact-details {padding-top:10px}
+.editorial .contact-details p {overflow-wrap:anywhere}
+.editorial .contact-form {background:#f3f2ef;padding:clamp(20px,4vw,40px)}
+.editorial .contact-form label {display:block;font-size:14px;font-weight:600;margin:18px 0 6px}
+.editorial .contact-form input,.editorial .contact-form textarea {font:inherit;color:#292929;border:1px solid #bdb8b0;background:#fff;width:100%;padding:10px;border-radius:2px}
+.editorial .contact-form textarea {resize:vertical;min-height:150px}
+.editorial .contact-form button {font:inherit;cursor:pointer;margin-top:18px}
+.editorial .contact-note {font-size:13px;color:#555;margin-top:14px}
+.editorial.case-study .project-facts {background:#f3f2ef;border-color:#dedbd6;border-radius:0}
+.editorial.case-study .project-facts h3,.editorial.case-study .project-facts dt {color:#292929}
+.editorial.case-study .card {border-color:#dedbd6;box-shadow:none;border-radius:4px}
+.editorial.case-study .study-step,.editorial.case-study .study-flow .card:first-child,.editorial.case-study .study-flow .card:last-child {background:#f3f2ef;border-color:#dedbd6}
+@media(max-width:800px){.editorial.interior .page-header{padding-block:36px 28px}.editorial .project-gallery,.editorial .contact-layout{grid-template-columns:1fr}.editorial .language-grid{grid-template-columns:1fr}.editorial.interior main{padding-bottom:48px}.editorial .resume-viewer{height:65vh}}
