@@ -1,61 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <meta
-    name="description"
-    content="Contact Haley Luu regarding opportunities in epidemiology, public health data, health informatics, healthcare analytics, and research."
-  >
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Haley Luu about epidemiology, healthcare analytics and public health research.">
   <title>Contact | Haley Luu</title>
-
-  <link rel="stylesheet" href="styles.css?v=20261211-5">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css?v=20261217b">
+  
+  <script defer src="assets/portfolio.js"></script>
 </head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="wrap nav-inner">
+  <a class="nav-name" href="index.html">Haley Luu</a>
+  <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+  <div class="nav-links" id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a class="active" aria-current="page" href="contact.html">Contact</a>
+  </div>
+</div></nav>
+<main id="main">
+<header class="page-header"><div class="wrap"><p class="eyebrow">Contact</p><h1>Let’s connect</h1><p class="lead">Completing my MPH online from Virginia has made me appreciate every opportunity to connect with others in public health. I’d love to hear about your work and explore ways we might collaborate.</p></div></header><div class="wrap contact-layout"><section><h2>Contact details</h2>
+<h3>Email</h3><a href="mailto:contact@haleyluu.com">contact@haleyluu.com</a>
+<h3>LinkedIn</h3><a href="https://www.linkedin.com/in/haley-luu/" target="_blank" rel="noopener noreferrer">Connect with me on LinkedIn</a>
+<h3>Resume</h3><a href="resume.html">View my resume</a></section><form class="contact-form" id="contact-form" action="https://formspree.io/f/xoeweyrk" method="POST"><h2>Send a message</h2><label for="sender-name">Name</label><input id="sender-name" name="name" autocomplete="name" required><label for="sender-email">Email address</label><input id="sender-email" name="email" type="email" autocomplete="email" required><label for="subject">Subject</label><input id="subject" name="subject" required><label for="message">Message</label><textarea id="message" name="message" required></textarea><div hidden><label for="contact-trap">Leave this field empty</label><input id="contact-trap" name="_gotcha" tabindex="-1" autocomplete="off"></div><button class="button" type="submit">Send message</button><p id="contact-status" role="status" aria-live="polite" tabindex="-1" hidden></p><p class="contact-note">This form uses Formspree. Please leave out sensitive personal or medical information.</p></form></div>
+</main>
 
-<body class="editorial interior">
-  <nav>
-    <div class="nav-container">
-      <a class="nav-name" href="/">Haley Luu</a>
-
-      <div class="nav-links">
-        <a href="/">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="experience.html">Experience</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills</a>
-        <a href="honors.html">Honors</a>
-        <a href="resume.html">Resume</a>
-        <a class="active" href="contact.html">Contact</a>
-      </div>
-    </div>
-  </nav>
-
-  <header class="page-header">
-    <div class="page-header-content">
-      <p class="eyebrow">Connect With Me</p>
-
-      <h1>Let's connect.</h1>
-
-      <p class="page-intro">
-        I welcome opportunities to connect with professionals and organizations
-        working in epidemiology, healthcare analytics, public health informatics,
-        and research. 
-      </p>
-    </div>
-  </header>
-
-  <main><div class="contact-layout"><div class="contact-details"><p class="eyebrow">Get in touch</p><h2>Find me here.</h2><p>I welcome professional opportunities, research collaborations and conversations about public health.</p><h3>Email</h3><p><a href="mailto:haleyluu.contact@gmail.com">haleyluu.contact@gmail.com</a></p><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/haley-luu/" target="_blank" rel="noopener noreferrer">Connect with me ↗</a></p><h3>Resume</h3><p><a href="resume.html">View my Resume →</a></p></div><form class="contact-form" id="contact-form" action="https://formspree.io/f/xoeweyrk" method="POST"><h2>Write me a message.</h2><p>Send me a message directly using the form below.</p><label for="sender-name">Name</label><input id="sender-name" name="name" autocomplete="name" required><label for="sender-email">Email address</label><input id="sender-email" name="email" type="email" autocomplete="email" required><label for="subject">Subject</label><input id="subject" name="subject" required><label for="message">Message</label><textarea id="message" name="message" required></textarea><div hidden><label for="contact-trap">Leave this field empty</label><input id="contact-trap" name="_gotcha" tabindex="-1" autocomplete="off"></div><button class="button" type="submit">Send message →</button><p id="contact-status" role="status" aria-live="polite" tabindex="-1" hidden></p><p class="contact-note">Your message is submitted securely through Formspree. Please avoid including sensitive personal or medical information.</p></form></div></main>
-
-  <footer>
-    <p>© 2026 Haley Luu | Built with GitHub Pages</p>
-  </footer>
+<footer><div class="wrap"><span>© 2026 Haley Luu</span><a href="https://www.linkedin.com/in/haley-luu/" rel="noopener noreferrer" target="_blank">LinkedIn</a></div></footer>
 <script>
 (function () {
   const form = document.getElementById("contact-form");
@@ -76,20 +54,21 @@
       });
       if (!response.ok) throw new Error("Submission failed");
       form.reset();
-      status.textContent = "Thank you for reaching out. Your message has been sent successfully. I look forward to connecting with you.";
+      status.textContent = "Thanks for reaching out. Your message has been sent.";
       status.style.color = "#292929";
     } catch (error) {
-      status.textContent = "Your message could not be sent. Please try again or contact me directly at haleyluu.contact@gmail.com. Your message is still in the form.";
+      status.textContent = "Your message could not be sent. Please try again or contact me directly at contact@haleyluu.com. Your message is still in the form.";
       status.style.color = "#8b3030";
     } finally {
       form.removeAttribute("aria-busy");
       button.disabled = false;
-      button.textContent = "Send message →";
+      button.textContent = "Send message";
       status.hidden = false;
       status.style.marginTop = "18px";
       status.focus();
     }
   });
 })();
-</script></body>
+</script>
+</body>
 </html>

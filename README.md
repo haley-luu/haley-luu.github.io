@@ -1,33 +1,15 @@
-# Haley Luu | Epidemiology & Healthcare Data Portfolio
+# Haley Luu | Epidemiology and healthcare analytics
 
-Welcome to my professional portfolio! I am completing an MPH in Epidemiology and a Data Science Certificate at UTHealth Houston School of Public Health, with an expected graduation date of December 2026. My background spans biomedical research, healthcare, pharmacy, and public health informatics.
+[Portfolio](https://haleyluu.com/) · [LinkedIn](https://www.linkedin.com/in/haley-luu/)
 
-My interests include applied epidemiology, healthcare data analytics, disease prevention, and health equity. Through my academic and professional experiences, I have developed skills in statistical analysis, healthcare data management, data visualization, and scientific research.
+My portfolio includes a [Stata analysis of sleep and cholesterol](https://haleyluu.com/projects/nhanes/), an [interactive hospital dashboard with fictional records](https://haleyluu.com/projects/rgv-hie/) and a [proposed pharmacy-based trial](https://haleyluu.com/projects/nsaid-aki/).
 
-## Portfolio
-[View My Portfolio](https://haley-luu.github.io/)
+The six main pages are Home, About, Experience, Projects, Resume and Contact. Professional development and honors are under About. Technical skills and languages are under Experience.
 
-My portfolio includes:
+## NHANES files
 
-- **About:** My academic background and professional interests.
-- **Experience:** My professional and applied research experience.
-- **Projects:** Academic and applied epidemiology and data analysis projects.
-- **Skills:** Technical tools, analytical methods, and research skills.
-- **Resume:** My current professional resume.
-- **Contact:** Ways to connect with me.
+The `assets/nhanes/` folder contains the research report, slides, Stata code and a ZIP of aggregate results with a data guide. Running the code requires access to the instructor-compiled course extract. No participant records are included.
 
-## Projects
+## Local preview
 
-Selected projects include:
-
-- **RGV HIE Practicum:** Healthcare data analytics and interactive dashboard development using SQL Server and Amazon QuickSight.
-- **MPH Epidemiology Capstone:** Proposed pharmacist-led intervention to reduce high-risk oral NSAID use among adults with chronic kidney disease.
-- **Infant Birthweight Analysis:** Multivariable linear regression using Stata.
-- **Primary Biliary Cirrhosis Analysis:** Statistical analysis of simulated clinical trial data.
-- **CRP and Anxiety:** Development of a proposed epidemiologic study protocol.
-- **Asian American Health Disparities:** Research examining co-occurring mental and chronic physical health conditions.
-
-Additional project materials, visualizations, and documentation will be added as they are finalized and reviewed for appropriate public sharing.
-
-## Connect
-[LinkedIn](https://www.linkedin.com/in/haley-luu/)
+Open `index.html` or run a static server from the project root. The site uses HTML, CSS and JavaScript. The contact form submits to Formspree.

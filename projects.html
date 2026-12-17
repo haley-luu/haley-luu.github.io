@@ -1,250 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-
-  <meta
-    name="viewport"
-    content="width=device-width, initial-scale=1.0"
-  >
-
-  <meta
-    name="description"
-    content="Selected academic projects by Haley Luu in biostatistics, epidemiology, field research, health disparities, and public health communication."
-  >
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Haley Luu’s NHANES analysis, hospital dashboard, MPH capstone and additional academic work.">
   <title>Projects | Haley Luu</title>
-
-  <link rel="stylesheet" href="styles.css?v=20261211-5">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="styles.css?v=20261217b">
+  
+  <script defer src="assets/portfolio.js"></script>
 </head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="wrap nav-inner">
+  <a class="nav-name" href="index.html">Haley Luu</a>
+  <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+  <div class="nav-links" id="menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="experience.html">Experience</a>
+      <a class="active" aria-current="page" href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+  </div>
+</div></nav>
+<main id="main">
+<header class="page-header"><div class="wrap"><p class="eyebrow">Applied and academic work</p><h1>Projects</h1><p class="lead">Several of my projects focus on chronic disease, mental health, and health disparities. My capstone is especially meaningful to me because I was able to draw on my pharmacy background to explore ways to prevent kidney injury in my own community.</p></div></header><section class="section featured"><div class="wrap"><h2 class="sr">Featured projects</h2><div class="works"><article class="work"><div class="art"><div class="mini" role="img" aria-label="Adjusted differences in total cholesterol. Both 95% confidence intervals include zero."><b>Adjusted total cholesterol</b><div><span>Under 7 h</span><span class="band-plot" aria-hidden="true"><span class="whisker" style="left:29.207%;width:56.685%"></span><span class="point" style="left:57.549%"></span></span></div><div><span>Over 8 h</span><span class="band-plot" aria-hidden="true"><span class="whisker" style="left:8.392%;width:44.939%"></span><span class="point" style="left:30.862%"></span></span></div><div><span></span><span class="mini-scale"><span>−5</span><span>0</span><span>5</span></span></div><small>Difference in mg/dL · 95% CI</small></div></div>
+<p class="eyebrow">Statistical analysis</p><h3>Sleep duration and cholesterol</h3><p>I used Stata to examine how cholesterol measures varied with sleep duration among 6,081 adults in NHANES.</p><a class="text-link" href="projects/nhanes/index.html">Explore the analysis</a></article><article class="work"><div class="art"><svg width="300" height="175" viewBox="0 0 300 175" role="img" aria-label="Populated synthetic Hospital Alerts dashboard preview"><rect x="1" y="1" width="298" height="173" rx="4" fill="#fff" stroke="#c6c5c0"/><rect x="2" y="2" width="296" height="26" rx="3" fill="#293d49"/><text x="10" y="13" font-size="9" font-weight="bold" fill="#fff">Hospital Alerts</text><text x="10" y="22" font-size="6" fill="#e0ecef">FICTIONAL DATA · PORTFOLIO DEMO</text><rect x="9" y="33" width="92" height="14" rx="2" fill="#edf3f4" stroke="#d3dfe1"/><text x="14" y="42" font-size="6.5" fill="#293d49">Last 14 days ▾</text><text x="112" y="42" font-size="7" fill="#293d49">5 encounters · 4 patients</text><text x="9" y="59" font-size="8" font-weight="bold" fill="#293d49">Hospital Events with Diagnoses</text><rect x="9" y="64" width="282" height="12" fill="#dce7ec"/><rect x="9" y="76" width="282" height="14" fill="#fff"/><rect x="9" y="90" width="282" height="14" fill="#f1f5f6"/><rect x="9" y="104" width="282" height="14" fill="#fff"/><g font-size="6.5" fill="#293d49"><text x="13" y="72">MRN</text><text x="52" y="72">UPID</text><text x="105" y="72">Patient</text><text x="166" y="72">Department</text><text x="238" y="72">Diagnosis</text><text x="13" y="85">P001</text><text x="52" y="85">DEMO-101</text><text x="105" y="85">A. Sample</text><text x="166" y="85">Emergency</text><text x="238" y="85">R10.9</text><text x="13" y="99">P002</text><text x="52" y="99">DEMO-102</text><text x="105" y="99">J. Sample</text><text x="166" y="99">Inpatient</text><text x="238" y="99">R06.02</text><text x="13" y="113">P001</text><text x="52" y="113">DEMO-101</text><text x="105" y="113">A. Sample</text><text x="166" y="113">Inpatient</text><text x="238" y="113">E86.0</text></g><text x="9" y="131" font-size="8" font-weight="bold" fill="#293d49">Patient Demographics</text><rect x="9" y="136" width="282" height="11" fill="#dce7ec"/><rect x="9" y="158" width="282" height="11" fill="#f1f5f6"/><g font-size="6.5" fill="#293d49"><text x="13" y="144">MRN</text><text x="90" y="144">Patient</text><text x="194" y="144">Coverage</text><text x="13" y="155">P001</text><text x="90" y="155">Avery Sample</text><text x="194" y="155">Demo Commercial</text><text x="13" y="166">P002</text><text x="90" y="166">Jordan Sample</text><text x="194" y="166">Demo Medicare</text></g></svg></div>
+<p class="eyebrow">Healthcare analytics</p><h3>Hospital Alerts dashboard</h3><p>I joined hospital encounters with patient records in SQL Server and built a QuickSight dashboard for care teams at RGV HIE.</p><a class="text-link" href="projects/rgv-hie/index.html">Explore the dashboard</a></article><article class="work"><div class="art"><svg width="300" height="175" viewBox="0 0 300 175" role="img" aria-label="Simplified proposed cluster randomized trial design"><g fill="#fff" stroke="#aaa49c"><rect x="85" y="7" width="130" height="32"/><rect x="12" y="65" width="126" height="35"/><rect x="162" y="65" width="126" height="35"/><rect x="65" y="130" width="170" height="32"/></g><path d="M150 39V51H75V65M150 51H225V65M75 100V115H225V100M150 115V130" fill="none" stroke="#777"/><g font-size="10" fill="#292929" text-anchor="middle"><text x="150" y="27">Pharmacy randomization</text><text x="75" y="86">Intervention</text><text x="225" y="86">Usual care</text><text x="150" y="150">Six-month assessment</text></g></svg></div>
+<p class="eyebrow">Study design</p><h3>Medication safety and kidney injury</h3><p>I designed a cluster-randomized trial to compare pharmacist counseling with usual care. The proposed study would track high-risk use of NSAIDs over six months.</p><a class="text-link" href="projects/nsaid-aki/index.html">Read the proposal</a></article></div></div></section><section class="section tint" id="additional"><div class="wrap"><h2>Additional academic work</h2><div class="education"><article id="birthweight" class="summary"><h3>Factors associated with infant birthweight</h3><p>I used multivariable linear regression in Stata to identify factors associated with lower birthweight, assess model assumptions and interpret adjusted estimates.</p></article><article id="pbc-analysis" class="summary"><h3>D-penicillamine and primary biliary cirrhosis</h3><p>Using simulated clinical trial data, I compared treatment and placebo groups, examined clinical measures across disease stages and fit linear models in Stata.</p></article><article id="crp-anxiety" class="summary"><h3>C-reactive protein and anxiety among women in Houston</h3><p>My team drafted a manual of procedures for a proposed study, covering recruitment, data collection, biospecimen handling, and quality control.</p></article><article id="asian-american-health" class="summary"><h3>Mental health and chronic physical conditions among Asian Americans</h3><p>I reviewed how social determinants of health may shape the co-occurrence of mental and physical conditions and identified gaps for future research.</p></article></div><p class="status">Full project details coming soon.</p></div></section>
+</main>
+<section class="next"><div class="wrap"><h2>My background at a glance</h2><a class="button light" href="resume.html">View resume</a></div></section>
+<footer><div class="wrap"><span>© 2026 Haley Luu</span><a href="https://www.linkedin.com/in/haley-luu/" rel="noopener noreferrer" target="_blank">LinkedIn</a></div></footer>
 
-<body class="editorial interior">
-  <nav>
-    <div class="nav-container">
-      <a class="nav-name" href="/">Haley Luu</a>
-
-      <div class="nav-links">
-        <a href="/">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="experience.html">Experience</a>
-        <a class="active" href="projects.html">Projects</a>
-        <a href="skills.html">Skills</a>
-        <a href="honors.html">Honors</a>
-        <a href="resume.html">Resume</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </div>
-  </nav>
-
-  <header class="page-header">
-    <div class="page-header-content">
-      <p class="eyebrow">Applied & Academic Projects</p>
-
-      <h1>Projects</h1>
-
-      <p class="page-intro">
-        My projects reflect my experience applying epidemiologic, statistical, 
-        and analytical methods to public health and healthcare challenges. They
-        include healthcare data visualization, study design, quantitative 
-        analysis, and research focused on disease prevention and disparities.
-      </p>
-    </div>
-  </header>
-
-  <main>
-    <div class="project-gallery">
-      
-      <article class="gallery-item" data-category="analytics">
-<div class="gallery-preview"><svg width="300" height="175" viewBox="0 0 300 175" role="img" aria-label="Populated synthetic Hospital Alerts dashboard preview"><rect x="1" y="1" width="298" height="173" rx="4" fill="#fff" stroke="#c6c5c0"/><rect x="2" y="2" width="296" height="26" rx="3" fill="#293d49"/><text x="10" y="13" font-size="9" font-weight="bold" fill="#fff">Hospital Alerts</text><text x="10" y="22" font-size="6" fill="#e0ecef">FICTIONAL DATA · PORTFOLIO DEMO</text><rect x="9" y="33" width="92" height="14" rx="2" fill="#edf3f4" stroke="#d3dfe1"/><text x="14" y="42" font-size="6.5" fill="#293d49">Last 14 days ▾</text><text x="112" y="42" font-size="7" fill="#293d49">5 encounters · 4 patients</text><text x="9" y="59" font-size="8" font-weight="bold" fill="#293d49">Hospital Events with Diagnoses</text><rect x="9" y="64" width="282" height="12" fill="#dce7ec"/><rect x="9" y="76" width="282" height="14" fill="#fff"/><rect x="9" y="90" width="282" height="14" fill="#f1f5f6"/><rect x="9" y="104" width="282" height="14" fill="#fff"/><g font-size="6.5" fill="#293d49"><text x="13" y="72">MRN</text><text x="52" y="72">UPID</text><text x="105" y="72">Patient</text><text x="166" y="72">Department</text><text x="238" y="72">Diagnosis</text><text x="13" y="85">P001</text><text x="52" y="85">DEMO-101</text><text x="105" y="85">A. Sample</text><text x="166" y="85">Emergency</text><text x="238" y="85">R10.9</text><text x="13" y="99">P002</text><text x="52" y="99">DEMO-102</text><text x="105" y="99">J. Sample</text><text x="166" y="99">Inpatient</text><text x="238" y="99">R06.02</text><text x="13" y="113">P001</text><text x="52" y="113">DEMO-101</text><text x="105" y="113">A. Sample</text><text x="166" y="113">Inpatient</text><text x="238" y="113">E86.0</text></g><text x="9" y="131" font-size="8" font-weight="bold" fill="#293d49">Patient Demographics</text><rect x="9" y="136" width="282" height="11" fill="#dce7ec"/><rect x="9" y="158" width="282" height="11" fill="#f1f5f6"/><g font-size="6.5" fill="#293d49"><text x="13" y="144">MRN</text><text x="90" y="144">Patient</text><text x="194" y="144">Coverage</text><text x="13" y="155">P001</text><text x="90" y="155">Avery Sample</text><text x="194" y="155">Demo Commercial</text><text x="13" y="166">P002</text><text x="90" y="166">Jordan Sample</text><text x="194" y="166">Demo Medicare</text></g></svg><small>Synthetic dashboard preview · interactive demo available</small></div>
-        <p class="eyebrow">01 / Healthcare analytics</p><h3>Healthcare Data Analytics &amp; Visualization — RGV HIE</h3>
-      
-        <p>
-          For my MPH practicum, I developed an interactive dashboard using
-          Amazon QuickSight and SQL Server to visualize patient demographics
-          and hospital encounters for clinical partners of Rio Grande Valley
-          Health Information Exchange.
-        </p>
-      
-        <p>
-          The dashboard was designed to support hospital encounter monitoring,
-          patient follow-up, and care coordination.
-        </p>
-      
-        <div class="tags">
-          <span class="tag">SQL Server</span>
-          <span class="tag lilac">Amazon QuickSight</span>
-          <span class="tag">Healthcare Analytics</span>
-          <span class="tag lilac">Data Visualization</span>
-          <span class="tag">Data Validation</span>
-        </div>
-        <a class="card-link" href="projects/rgv-hie/">View case study &amp; interactive demo →</a>
-      
-      </article>
-
-      <article class="gallery-item" data-category="epi">
-<div class="gallery-preview"><svg width="300" height="175" viewBox="0 0 300 175" role="img" aria-label="Simplified proposed cluster randomized trial design"><g fill="#fff" stroke="#aaa49c"><rect x="85" y="7" width="130" height="32"/><rect x="12" y="65" width="126" height="35"/><rect x="162" y="65" width="126" height="35"/><rect x="65" y="130" width="170" height="32"/></g><path d="M150 39V51H75V65M150 51H225V65M75 100V115H225V100M150 115V130" fill="none" stroke="#777"/><g font-size="10" fill="#292929" text-anchor="middle"><text x="150" y="27">Pharmacy randomization</text><text x="75" y="86">Intervention</text><text x="225" y="86">Usual care</text><text x="150" y="150">Six-month assessment</text></g></svg><small>Proposed study design · MPH capstone</small></div>
-        <p class="eyebrow">02 / Epidemiology</p><h3>Preventing NSAID-Associated Acute Kidney Injury — MPH Capstone</h3>
-      
-        <p>
-          For my MPH Epidemiology capstone, I developed a proposed
-          pharmacist-led intervention to reduce high-risk oral NSAID use
-          among underserved adults with pre-existing chronic kidney
-          disease in Frederick County and Winchester City, Virginia.
-        </p>
-      
-        <p>
-          The project incorporates epidemiologic evidence, a prospective
-          cluster-randomized study design, and a focus on medication safety,
-          healthcare access, and prevention.
-        </p>
-      
-        <div class="tags">
-          <span class="tag">Applied Epidemiology</span>
-          <span class="tag lilac">Study Design</span>
-          <span class="tag">Disease Prevention</span>
-          <span class="tag lilac">Medication Safety</span>
-          <span class="tag">Health Equity</span>
-        </div>
-        <a class="card-link" href="projects/nsaid-aki/">View study proposal &amp; case study →</a>
-
-      </article>
-
-      <article class="gallery-item" data-category="stats">
-
-        <p class="eyebrow">03 / Statistical analysis</p><h3>Factors Associated With Infant Birthweight</h3>
-
-        <p>
-          For my Intermediate Biostatistics final project, I used
-          multivariable linear regression to identify factors associated with
-          infant birthweight, with particular attention to factors associated
-          with lower birthweight.
-        </p>
-
-        <p>
-          I completed the analysis in Stata, evaluated model assumptions and
-          diagnostics, interpreted adjusted associations, and presented the
-          analysis in a report organized into Introduction, Methods, Results,
-          and Discussion sections.
-        </p>
-
-        <div class="tags">
-          <span class="tag">Stata</span>
-          <span class="tag lilac">Multivariable Linear Regression</span>
-          <span class="tag">Model Diagnostics</span>
-          <span class="tag lilac">Maternal and Child Health</span>
-        </div>
-
-        <p class="project-status">Full project details coming soon.</p>
-      </article>
-
-      <article class="gallery-item" data-category="stats">
-
-        <p class="eyebrow">04 / Clinical research</p><h3>
-          D-Penicillamine Treatment and Primary Biliary Cirrhosis
-        </h3>
-
-        <p>
-          For my Introduction to Biostatistics final project, I analyzed a
-          simulated dataset based on a randomized clinical trial comparing
-          D-penicillamine treatment with placebo among patients with primary
-          biliary cirrhosis.
-        </p>
-
-        <p>
-          I used Stata to summarize participant characteristics, compare
-          clinical and biochemical measures, examine differences across
-          histologic disease stages, and fit linear regression models.
-        </p>
-
-        <div class="tags">
-          <span class="tag">Stata</span>
-          <span class="tag lilac">Clinical Trial Data</span>
-          <span class="tag">Hypothesis Testing</span>
-          <span class="tag lilac">Linear Regression</span>
-        </div>
-
-        <p class="project-status">Full project details coming soon.</p>
-      </article>
-
-      <article class="gallery-item" data-category="epi">
-
-        <p class="eyebrow">05 / Field epidemiology</p><h3>
-          C-Reactive Protein and Anxiety Among Women in Houston
-        </h3>
-
-        <p>
-          For my Field Epidemiology course, I worked with two classmates to
-          develop a Manual of Procedures for a proposed study evaluating the
-          association between C-reactive protein levels and anxiety among
-          adult women residing in Houston.
-        </p>
-
-        <p>
-          Our team developed a comprehensive Manual of Procedures,
-          including protocols for participant recruitment, field data
-          collection, biospecimen handling, quality control, staff
-          responsibilities, and standardized documentation.
-        </p>
-
-        <div class="tags">
-          <span class="tag">Field Epidemiology</span>
-          <span class="tag lilac">Study Design</span>
-          <span class="tag">Data Collection</span>
-          <span class="tag lilac">Quality Control</span>
-          <span class="tag">Team Project</span>
-        </div>
-
-        <p class="project-status">Full project details coming soon.</p>
-      </article>
-
-      <article class="gallery-item" data-category="research">
-
-        <p class="eyebrow">06 / Health disparities</p><h3>
-          Co-occurrence of Mental Health and Chronic Physical Conditions
-          Among Asian Americans
-        </h3>
-
-        <p>
-          For my Epidemiologic Methods in Population Health Differences
-          course, I developed a presentation focused on the co-occurrence of
-          mental health and chronic physical conditions among Asian Americans.
-        </p>
-
-        <p>
-          Using a social determinants of health approach, I described the
-          population and health disparity, reviewed factors that may
-          contribute to the disparity, identified gaps in the literature, and
-          developed recommendations for future research.
-        </p>
-
-        <div class="tags">
-          <span class="tag">Health Disparities</span>
-          <span class="tag lilac">Asian American Health</span>
-          <span class="tag">Social Determinants of Health</span>
-          <span class="tag lilac">Literature Synthesis</span>
-        </div>
-        
-        <p class="project-status">Full project details coming soon.</p>
-      </article>
-    </div>
-
-    <section>
-      <h2>Project materials & updates</h2>
-
-      <p class="section-intro">
-        This portfolio includes completed academic projects and ongoing work.
-        Additional project summaries, visualizations, and supporting materials
-        will be added as they are finalized and reviewed for appropriate public 
-        sharing. Simulated data and proposed study designs are identified accordingly
-        where applicable.
-      </p>
-    </section>
-  </main>
-<section class="editorial-band closing-band"><div class="editorial-inner"><h2>the skills behind my work.</h2><p>Learn more about the methods, tools and competencies I bring to research and analysis.</p><div class="closing-actions"><a class="button" href="skills.html">Explore my skills →</a><a href="experience.html">View experience →</a></div></div></section>
-
-  <footer>
-    <p>© 2026 Haley Luu | Built with GitHub Pages</p>
-  </footer>
 </body>
 </html>

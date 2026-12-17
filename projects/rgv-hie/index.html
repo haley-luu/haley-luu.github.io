@@ -1,12 +1,15 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Healthcare data integration and dashboard development practicum by Haley Luu.">
-<title>Healthcare Analytics | Haley Luu</title>
-<link rel="stylesheet" href="../../styles.css?v=20261211-5">
-<style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A hospital alerts dashboard built in Amazon QuickSight and SQL Server, with a fictional interactive demo.">
+  <title>Healthcare data integration and dashboard development | Haley Luu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <link rel="stylesheet" href="../../styles.css?v=20261217b">
+  <style>
 .demo-table {width:100%;border-collapse:collapse;font-size:14px}
 .demo-table th,.demo-table td {padding:10px;text-align:left;border-bottom:1px solid var(--border)}
 .demo-table th {background:var(--accent-light)}
@@ -24,22 +27,32 @@
 .frozen-events th:nth-child(-n+5){background:#dfeaf7;z-index:2}
 }
 </style>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap">
+  <script defer src="../../assets/portfolio.js"></script>
 </head>
-<body class="editorial interior case-study">
-<nav><div class="nav-container"><a class="nav-name" href="/">Haley Luu</a><div class="nav-links">
-<a href="/">Home</a><a href="../../about.html">About Me</a><a href="../../experience.html">Experience</a><a class="active" href="../../projects.html">Projects</a><a href="../../skills.html">Skills</a><a href="../../honors.html">Honors</a>
-        <a href="../../resume.html">Resume</a><a href="../../contact.html">Contact</a>
-</div></div></nav>
-<header class="page-header"><div class="page-header-content">
+<body class="case-study">
+<a class="skip" href="#main">Skip to content</a>
+<nav aria-label="Main"><div class="wrap nav-inner">
+  <a class="nav-name" href="../../index.html">Haley Luu</a>
+  <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="menu" hidden>Menu</button>
+  <div class="nav-links" id="menu">
+      <a href="../../index.html">Home</a>
+      <a href="../../about.html">About</a>
+      <a href="../../experience.html">Experience</a>
+      <a class="active" aria-current="location" href="../../projects.html">Projects</a>
+      <a href="../../resume.html">Resume</a>
+      <a href="../../contact.html">Contact</a>
+  </div>
+</div></nav>
+<main id="main">
+<header class="page-header"><div class="wrap">
 <p class="eyebrow">Applied Healthcare Analytics | Summer 2026</p>
-<h1>Healthcare Data Integration &amp; Dashboard Development</h1>
-<p class="page-intro">Connected Care Exchange / RGV HIE · MPH Epidemiology Practicum</p>
-<div class="tags"><span class="tag">Amazon QuickSight</span><span class="tag lilac">SQL Server</span><span class="tag">Data Integration</span><span class="tag lilac">Healthcare Informatics</span></div>
+<h1>Healthcare data integration and dashboard development</h1>
+<p class="lead">Connected Care Exchange / RGV HIE · MPH Epidemiology Practicum</p>
+<div class="tags"><span class="tag">Amazon QuickSight</span><span class="tag lilac">SQL Server</span><span class="tag">Data integration</span><span class="tag lilac">Healthcare informatics</span></div>
 </div></header>
-<main>
-<a href="../../projects.html">← All projects</a>
-<section style="margin-top:32px">
+<div class="case-content wrap">
+<a href="../../projects.html">All projects</a>
+<section >
 <div class="project-overview"><div><h2>Project overview</h2>
 <p class="section-intro">I developed an interactive Hospital Alerts dashboard to bring patient demographics and hospital encounter information together for authorized healthcare users. The goal was to support care coordination and patient follow-up following hospital encounters.</p>
 </div><aside class="project-facts"><h3>Project at a glance</h3><dl><dt>Setting</dt><dd>MPH practicum · Summer 2026</dd><dt>Tools</dt><dd>SQL Server · Amazon QuickSight</dd><dt>Focus</dt><dd>Healthcare data integration</dd><dt>Deliverable</dt><dd>Hospital Alerts dashboard</dd><dt>Public demo</dt><dd>Fictional records only</dd></dl></aside></div>
@@ -50,28 +63,29 @@
 </section>
 <section><h2>Technical workflow</h2>
 <div class="experience-list workflow-grid">
-<div class="experience-card"><h3>01 · Identify relevant data</h3><p>Review available healthcare data and identify information appropriate to the reporting objective.</p></div>
-<div class="experience-card"><h3>02 · Prepare the dataset</h3><p>Integrate related records using inner and left joins; standardize and select fields; consider missingness and record duplication.</p></div>
-<div class="experience-card"><h3>03 · Develop reporting views</h3><p>Organize encounter and demographic information into accessible interactive visuals in Amazon QuickSight.</p></div>
-<div class="experience-card"><h3>04 · Support knowledge transfer</h3><p>Demonstrate the workflow to stakeholders and develop technical guidance for future development and maintenance.</p></div>
+<div class="experience-card"><h3>Identify relevant data</h3><p>Review available healthcare data and identify information appropriate to the reporting objective.</p></div>
+<div class="experience-card"><h3>Prepare the dataset</h3><p>Use inner and left joins, standardize the selected fields and check for missing or duplicate records.</p></div>
+<div class="experience-card"><h3>Develop reporting views</h3><p>Organize encounter and demographic information into accessible interactive visuals in Amazon QuickSight.</p></div>
+<div class="experience-card"><h3>Support knowledge transfer</h3><p>Demonstrate the workflow to stakeholders and develop technical guidance for future development and maintenance.</p></div>
 </div></section>
-<section><h2>Interactive dashboard demonstration</h2>
-<p class="section-intro">This independent, simplified web demonstration uses entirely fictional records. It illustrates the concept of linking encounter and demographic views; it is not an original QuickSight screenshot, a replica of an internal system, or a live clinical tool.</p>
+<section id="demo"><h2>Interactive dashboard demo</h2>
+<p class="section-intro">I built this separate demo with fictional records to show how encounter and demographic tables work together. The original QuickSight dashboard and patient data remain private.</p>
 <div class="card">
 <h3>Hospital Alerts — fictional demonstration</h3><p><strong>Synthetic data only.</strong> All people, facilities, identifiers, contact and coverage details are invented. Field labels are generalized for public demonstration.</p>
 <div class="demo-controls"><label for="date-filter">Admission dates:</label><select id="date-filter"><option value="14">Last 14 days</option><option value="7">Last 7 days</option><option value="all">All sample dates</option></select><label for="filter">Department:</label><select id="filter"><option value="all">All departments</option><option value="Emergency">Emergency</option><option value="Inpatient">Inpatient</option></select><label for="patient-filter">Patient:</label><select id="patient-filter"><option value="all">All patients</option></select><button type="button" id="reset-demo">Reset filters</button></div>
-<p id="counts" role="status" aria-live="polite"></p><p class="demo-hint">Scroll horizontally to explore all fields. The first five hospital event columns stay visible on wider screens; demographics scroll normally. Both tables respond to the filters above. Sample admission dates are generated relative to today so the demonstration remains populated.</p>
-<h3>Hospital Events with Diagnoses</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Hospital events scrollable table"><table class="demo-table frozen-events"><thead><tr><th scope="col">Demo MRN</th><th scope="col">Demo UPID</th><th scope="col">First name</th><th scope="col">Last name</th><th scope="col">Date of birth</th><th scope="col">Admission date</th><th scope="col">Discharge date</th><th scope="col">Facility</th><th scope="col">Department</th><th scope="col">Admission reason</th><th scope="col">Admitting provider</th><th scope="col">Discharge disposition</th><th scope="col">Diagnosis code</th><th scope="col">Diagnosis description</th></tr></thead><tbody id="encounters"></tbody></table></div>
-<h3 style="margin-top:24px">Patient Demographics</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Patient demographics scrollable table"><table class="demo-table"><thead><tr><th scope="col">Demo MRN</th><th scope="col">Demo UPID</th><th scope="col">First name</th><th scope="col">Last name</th><th scope="col">Middle name</th><th scope="col">Date of birth</th><th scope="col">Street address</th><th scope="col">City</th><th scope="col">State</th><th scope="col">ZIP code</th><th scope="col">Home phone</th><th scope="col">Primary care provider ID</th><th scope="col">PCP first name</th><th scope="col">PCP last name</th><th scope="col">Insurance plan ID</th><th scope="col">Insurance company</th><th scope="col">Insurance company phone</th><th scope="col">Insured employer</th><th scope="col">Policy number</th><th scope="col">Insurance updated</th></tr></thead><tbody id="patients"></tbody></table></div>
+<p id="counts" role="status" aria-live="polite"></p><p class="demo-hint">Scroll sideways to see all fields. On wider screens the first five hospital event columns stay in view. Filters update both tables. Sample dates are relative to today.</p>
+<h3>Hospital events with diagnoses</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Hospital events scrollable table"><table class="demo-table frozen-events"><thead><tr><th scope="col">Demo MRN</th><th scope="col">Demo UPID</th><th scope="col">First name</th><th scope="col">Last name</th><th scope="col">Date of birth</th><th scope="col">Admission date</th><th scope="col">Discharge date</th><th scope="col">Facility</th><th scope="col">Department</th><th scope="col">Admission reason</th><th scope="col">Admitting provider</th><th scope="col">Discharge disposition</th><th scope="col">Diagnosis code</th><th scope="col">Diagnosis description</th></tr></thead><tbody id="encounters"></tbody></table></div>
+<h3 style="margin-top:24px">Patient demographics</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Patient demographics scrollable table"><table class="demo-table"><thead><tr><th scope="col">Demo MRN</th><th scope="col">Demo UPID</th><th scope="col">First name</th><th scope="col">Last name</th><th scope="col">Middle name</th><th scope="col">Date of birth</th><th scope="col">Street address</th><th scope="col">City</th><th scope="col">State</th><th scope="col">ZIP code</th><th scope="col">Home phone</th><th scope="col">Primary care provider ID</th><th scope="col">PCP first name</th><th scope="col">PCP last name</th><th scope="col">Insurance plan ID</th><th scope="col">Insurance company</th><th scope="col">Insurance company phone</th><th scope="col">Insured employer</th><th scope="col">Policy number</th><th scope="col">Insurance updated</th></tr></thead><tbody id="patients"></tbody></table></div>
 <noscript><p>Enable JavaScript to view and filter the fictional demonstration records.</p></noscript>
 </div>
 </section>
 <section><h2>Epidemiologic &amp; data quality considerations</h2>
 <div class="content-block"><p>Patients can have multiple encounters or diagnoses, so a row count should not automatically be interpreted as a count of unique patients. Joining datasets can introduce duplicate records or exclude people without matching encounters. Missing information also does not necessarily indicate the absence of a condition or service.</p><p>These considerations are important for interpreting healthcare utilization, characterizing patient populations, and developing valid future reporting measures.</p></div>
 </section>
-<section><h2>Deliverables &amp; outcomes</h2><div class="content-block"><p>Completed dashboard development, workflow demonstration and technical documentation. The dashboard was intended to support care coordination; improvements in clinical outcomes or healthcare utilization were not measured as part of the practicum.</p><p>Original organizational materials, patient records and internal system configurations are not publicly shared. This page contains only a general project summary and an independent fictional demonstration.</p></div><a class="button secondary" href="../../projects.html">View all projects</a></section>
+<section><h2>Deliverables &amp; outcomes</h2><div class="content-block"><p>I built the dashboard, demonstrated its use and wrote a guide for the team. The practicum did not measure changes in clinical outcomes or healthcare use.</p><p>Original organizational materials, patient records and internal system configurations are not publicly shared. This page contains only a general project summary and an independent fictional demonstration.</p></div></section></div>
 </main>
-<footer><p>© 2026 Haley Luu | Built with GitHub Pages</p></footer>
+<section class="next"><div class="wrap"><h2>Other questions I’ve explored</h2><a class="button light" href="../../projects.html">View all projects</a></div></section>
+<footer><div class="wrap"><span>© 2026 Haley Luu</span><a href="https://www.linkedin.com/in/haley-luu/" rel="noopener noreferrer" target="_blank">LinkedIn</a></div></footer>
 <script>
 const people = [
 ["P001","DEMO-101","Avery","Sample","J","1972-04-15","Demo address 1","Example City","VA","00000","202-555-0101","PCP-01","Morgan","Example","PLAN-A","Demo Commercial","202-555-0111","Example Employer","DEMO-POL-01","2026-05-01"],
@@ -95,7 +109,8 @@ const dateFilter=document.getElementById("date-filter");
 const patientFilter=document.getElementById("patient-filter");
 people.forEach(p=>{const o=document.createElement("option");o.value=p[0];o.textContent=p[0]+" — "+p[2]+" "+p[3];patientFilter.appendChild(o)});
 function renderRows(id,rows){const body=document.getElementById(id);body.replaceChildren();rows.forEach(row=>{const tr=document.createElement("tr");row.forEach(value=>{const td=document.createElement("td");td.textContent=value;tr.appendChild(td)});body.appendChild(tr)})}
-function render(){const department=document.getElementById("filter").value;const patient=patientFilter.value;const cutoff=dateFilter.value==="all"?"":dayOffset(Number(dateFilter.value)-1);const rows=events.filter(e=>e[1]>=cutoff&&e[1]<=dayOffset(0)&&(department==="all"||e[4]===department)&&(patient==="all"||e[0]===patient));const ids=new Set(rows.map(e=>e[0]));renderRows("encounters",rows.map(e=>{const p=people.find(p=>p[0]===e[0]);return [p[0],p[1],p[2],p[3],p[5],...e.slice(1)]}));renderRows("patients",people.filter(p=>ids.has(p[0])));document.getElementById("counts").textContent=rows.length+" encounters · "+ids.size+" unique fictional patients";}
+function render(){const department=document.getElementById("filter").value;const patient=patientFilter.value;const cutoff=dateFilter.value==="all"?"":dayOffset(Number(dateFilter.value)-1);const rows=events.filter(e=>e[1]>=cutoff&&e[1]<=dayOffset(0)&&(department==="all"||e[4]===department)&&(patient==="all"||e[0]===patient));const ids=new Set(rows.map(e=>e[0]));renderRows("encounters",rows.map(e=>{const p=people.find(p=>p[0]===e[0]);return [p[0],p[1],p[2],p[3],p[5],...e.slice(1)]}));renderRows("patients",people.filter(p=>ids.has(p[0])));document.getElementById("counts").textContent=rows.length+(rows.length===1?" encounter":" encounters")+" · "+ids.size+(ids.size===1?" unique fictional patient":" unique fictional patients");}
 dateFilter.addEventListener("change",render);document.getElementById("filter").addEventListener("change",render);patientFilter.addEventListener("change",render);document.getElementById("reset-demo").addEventListener("click",()=>{document.getElementById("filter").value="all";patientFilter.value="all";dateFilter.value="14";render()});render();
 </script>
-</body></html>
+</body>
+</html>
