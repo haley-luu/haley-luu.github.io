@@ -280,3 +280,10 @@ dd+dt{margin-top:1.2rem}
 @media(min-width:1000px){.work h3{min-height:2.27em}}
 @media(min-width:801px) and (max-width:999px){.work h3{min-height:3.39em}}
 @media(min-width:391px) and (max-width:660px){.estimate{white-space:nowrap}.plot-row,.plot-head{font-size:.79rem;grid-template-columns:4.65rem minmax(0,1fr) 3rem}}
+
+/* Personal wordmark */
+.nav-name{display:inline-flex;align-items:baseline;gap:.15em;white-space:nowrap;flex-shrink:0}
+.nav-name .nav-mark{display:inline-block;width:auto;height:.76em;max-width:none;align-self:baseline;object-fit:contain}
+
+/* Center the single page-navigation button on desktop and mobile. */
+.next .wrap{justify-content:center;align-items:center}
